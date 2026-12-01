@@ -164,7 +164,7 @@ const Header = ({ cartCount = 0 }) => {
                     <div className="header-inner">
                         {/* Logo */}
                         <Link to="/" className="header-logo">
-                            <img src="/assets/logo.png" alt="Luxtra" />
+                            <img src={`${import.meta.env.BASE_URL}assets/logo.png`} alt="Luxtra" />
                             <h1>Luxtra</h1>
                         </Link>
 
@@ -314,7 +314,7 @@ const Header = ({ cartCount = 0 }) => {
                     >
                         <div className="mobile-nav-header">
                             <Link to="/" className="header-logo">
-                                <img src="/assets/logo.png" alt="Luxtra" />
+                                <img src={`${import.meta.env.BASE_URL}assets/logo.png`} alt="Luxtra" />
                                 <h1>Luxtra</h1>
                             </Link>
                             <button

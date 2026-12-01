@@ -90,7 +90,7 @@ const Register = () => {
                 >
                     <div className="auth-header">
                         <Link to="/" className="auth-logo">
-                            <img src="/assets/logo.png" alt="Luxtra" />
+                            <img src={`${import.meta.env.BASE_URL}assets/logo.png`} alt="Luxtra" />
                             <span>Luxtra</span>
                         </Link>
                         <h1>Create Account</h1>

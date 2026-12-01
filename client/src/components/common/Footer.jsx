@@ -125,7 +125,7 @@ const Footer = () => {
                         {/* Brand Section */}
                         <motion.div className="footer-brand" variants={itemVariants}>
                             <Link to="/" className="footer-logo">
-                                <img src="/assets/logo.png" alt="Luxtra" />
+                                <img src={`${import.meta.env.BASE_URL}assets/logo.png`} alt="Luxtra" />
                                 <h2>Luxtra</h2>
                             </Link>
                             <p>
@@ -253,7 +253,7 @@ const Footer = () => {
                 <div className="container">
                     <div className="footer-bottom-content">
                         <p className="copyright">
-                            © {new Date().getFullYear()} <a href="/">Luxtra</a>. All rights reserved.
+                            © {new Date().getFullYear()} <Link to="/">Luxtra</Link>. All rights reserved.
                             Made with ❤️ in India
                         </p>
                         <div className="footer-legal">
