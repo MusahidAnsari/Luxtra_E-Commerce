@@ -1,5 +1,6 @@
 const express = require('express');
 const Product = require('../models/Product');
+const protect = require('../middleware/authMiddleware');
 const router = express.Router();
 
 // @desc    Get all products
@@ -71,8 +72,12 @@ router.get('/:id', async (req, res) => {
 
 // @desc    Create a product (Admin only - for seeding)
 // @route   POST /api/products
-// @access  Public (should be Private/Admin)
-router.post('/', async (req, res) => {
+// @access  Private/Admin
+router.post('/', protect, async (req, res) => {
+    if (req.user.role !== 'admin') {
+        return res.status(403).json({ message: 'Not authorized as admin' });
+    }
+
     try {
         const product = new Product(req.body);
         const createdProduct = await product.save();
