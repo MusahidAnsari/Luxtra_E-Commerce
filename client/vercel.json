@@ -2,7 +2,7 @@
     "rewrites": [
         {
             "source": "/api/:match*",
-            "destination": "http://13.201.48.191:5000/api/:match*"
+            "destination": "https://luxtra-e-commerce.onrender.com/api/:match*"
         }
     ]
 }
