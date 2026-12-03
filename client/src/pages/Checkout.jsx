@@ -228,8 +228,12 @@ const Checkout = () => {
                                         <div className="payment-content">
                                             <span className="payment-icon">💳</span>
                                             <div>
-                                                <h4>Razorpay</h4>
-                                                <p>Credit/Debit Card, UPI, Netbanking</p>
+                                                <h4>Cards &amp; Netbanking</h4>
+                                                <p>Securely processed by Razorpay</p>
+                                                <div className="payment-brands" aria-label="Supported card networks">
+                                                    <span className="payment-brand">VISA</span>
+                                                    <span className="payment-brand">Mastercard</span>
+                                                </div>
                                             </div>
                                         </div>
                                     </label>
@@ -247,6 +251,10 @@ const Checkout = () => {
                                             <div>
                                                 <h4>UPI</h4>
                                                 <p>Google Pay, PhonePe, Paytm</p>
+                                                <div className="payment-brands" aria-label="Supported UPI apps">
+                                                    <span className="payment-brand">UPI</span>
+                                                    <span className="payment-brand">GPay</span>
+                                                </div>
                                                 {formData.paymentMethod === 'upi' && (
                                                     <div className="upi-details" style={{ marginTop: '10px', padding: '10px', background: '#f5f5f5', borderRadius: '4px', fontSize: '0.9em' }}>
                                                         <p><strong>UPI ID:</strong> ajaharhusaincse@okicici</p>
@@ -271,6 +279,9 @@ const Checkout = () => {
                                             <div>
                                                 <h4>Cash on Delivery</h4>
                                                 <p>Pay when you receive</p>
+                                                <div className="payment-brands" aria-label="Payment type">
+                                                    <span className="payment-brand">COD</span>
+                                                </div>
                                             </div>
                                         </div>
                                     </label>

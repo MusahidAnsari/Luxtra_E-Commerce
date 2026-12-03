@@ -261,14 +261,14 @@ const Footer = () => {
                             <Link to="/terms">Terms of Service</Link>
                             <Link to="/cookies">Cookie Policy</Link>
                         </div>
-                        <div className="payment-methods">
+                        <div className="footer-payment-methods">
                             <span>We Accept:</span>
-                            <div className="payment-icons">
-                                <div className="payment-icon">VISA</div>
-                                <div className="payment-icon">MC</div>
-                                <div className="payment-icon">UPI</div>
-                                <div className="payment-icon">GPay</div>
-                                <div className="payment-icon">COD</div>
+                            <div className="footer-payment-icons">
+                                <div className="footer-payment-icon">VISA</div>
+                                <div className="footer-payment-icon">MC</div>
+                                <div className="footer-payment-icon">UPI</div>
+                                <div className="footer-payment-icon">GPay</div>
+                                <div className="footer-payment-icon">COD</div>
                             </div>
                         </div>
                     </div>
